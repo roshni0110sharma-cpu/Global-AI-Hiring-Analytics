@@ -1,6 +1,6 @@
 # Data
 
-This folder contains the datasets and supporting documentation used in the Global AI Hiring Analytics (2020–2026) project.
+This folder contains the datasets and supporting documentation used in the **Global AI Hiring Analytics (2020–2026)** project.
 
 ## Project Dataset Overview
 
@@ -27,6 +27,15 @@ The project uses four primary datasets:
 3. `salary_offers.csv` – Salary offers and compensation-related information.
 4. `skills.csv` – Candidate skills, programming languages, AI specializations, and technical competencies.
 
+## Dataset Source
+
+The original dataset was obtained from Kaggle:
+
+[Global AI Hiring Analytics Dataset (2020–2026)](https://www.kaggle.com/datasets/kuldeepjangra/global-ai-hiring-analytics-dataset-2020-2026)
+
+**Source:** Kaggle  
+**Dataset Author:** Kuldeep Jangra
+
 ## Analytical Workflow
 
 The datasets are used for:
@@ -41,3 +50,5 @@ The datasets are used for:
 ## Note
 
 Original datasets are maintained separately from cleaned and transformed datasets. Analytical findings should be interpreted according to the coverage, definitions, and limitations of the supplied data.
+
+The original source files should remain unchanged to maintain data integrity and reproducibility.
