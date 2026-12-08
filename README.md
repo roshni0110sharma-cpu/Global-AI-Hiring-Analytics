@@ -226,7 +226,9 @@ Key analytical areas:
 - Hiring rate.
 - Hiring distribution across countries.
 - Hiring outcomes across industries.
-- Overall recruitment performance.
+- Overall recruitment performance.## Power BI Dashboard Preview
+
+![Executive Overview](Assets/dashboard_previews/Executive%20Overview.jpg)
 
 ### Dashboard 2: Candidate Demographics & Education
 
@@ -240,6 +242,8 @@ Key analytical areas:
 - University-tier analysis.
 - Hiring outcomes across demographic and educational groups.
 
+![Candidate Demographics](Assets/dashboard_previews/Candidate%20Demographics%20%26%20Education.jpg)
+
 ### Dashboard 3: Skills & Competency Analytics
 
 **Objective:** Evaluate candidate technical capabilities and assessment performance.
@@ -252,6 +256,8 @@ Key analytical areas:
 - AI specialisation analysis.
 - Programming language distribution.
 - Skills and competency comparisons.
+
+![Skills Analytics](Assets/dashboard_previews/Skills%20%26%20Competency%20Analytics.jpg)
 
 ### Dashboard 4: Salary & Compensation Analytics
 
@@ -267,6 +273,8 @@ Key analytical areas:
 - Country-wise compensation analysis.
 - Salary patterns by experience and work preference.
 
+![Salary Analytics](Assets/dashboard_previews/Salary%20%26%20Compensation%20Analytics.jpg)
+
 ### Dashboard 5: Recruitment Process & Hiring Outcomes
 
 **Objective:** Analyse recruitment efficiency and hiring outcomes.
@@ -280,6 +288,8 @@ Key analytical areas:
 - Hiring outcomes by education level.
 - Hiring outcomes by experience group.
 - Average hiring rounds.
+
+![Recruitment Analytics](Assets/dashboard_previews/Recruitment%20%26%20Hiring%20Outcomes.jpg)
 
 The dashboards include interactive filters to support different recruitment perspectives and comparisons.
 
@@ -361,8 +371,6 @@ Follow these steps to explore the complete project:
 5. Review `Assets/sql_output_screenshots/` to examine SQL execution evidence.
 6. Open the Power BI PDF to review all five dashboard pages.
 7. Open the `.pbix` file using Microsoft Power BI Desktop for interactive analysis.
-
-**Note:** The R scripts may require updating the input dataset file path to match the location of the project on your computer before execution.
 
 ## 15. Conclusion
 
