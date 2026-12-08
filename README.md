@@ -1,92 +1,96 @@
-# Global AI Hiring Analytics
+# Global AI Hiring Analytics (2020–2026)
 
-An End-to-End Data Analytics Project using PostgreSQL, R, and Microsoft Power BI
+### End-to-End HR & Business Analytics Project using PostgreSQL, R and Microsoft Power BI
+
+An end-to-end data analytics project focused on analysing global AI recruitment trends, candidate profiles, hiring outcomes, salary patterns, technical competencies and recruitment efficiency.
+
+The project follows a structured analytics workflow, combining relational database management, SQL-based data analysis, exploratory data analysis, predictive modelling and interactive business intelligence dashboards.
+
+The objective is to transform recruitment data into meaningful insights that can support data-driven human resource management and recruitment decisions.
+
+---
 
 ## 1. Project Overview
 
-Global AI Hiring Analytics is an end-to-end data analytics project focused on analysing recruitment patterns, candidate qualifications, technical competencies, salary trends, and hiring outcomes in the global AI job market.
+Recruitment and talent acquisition are important functions of human resource management. Organisations need to evaluate candidate qualifications, technical competencies, professional experience, salary expectations and hiring outcomes to make effective recruitment decisions.
 
-Organisations increasingly require skilled professionals in Artificial Intelligence, Machine Learning, Generative AI, and related technology domains. Understanding candidate profiles, assessment performance, compensation expectations, and recruitment outcomes can help organisations improve hiring strategies and workforce planning.
+This project analyses a Global AI Hiring Analytics dataset covering the period 2020–2026.
 
-This project follows a structured analytics workflow, starting with database creation and data preparation using PostgreSQL, followed by Exploratory Data Analysis and statistical modelling using R, and finally the development of interactive business intelligence dashboards using Microsoft Power BI.
+The analysis uses PostgreSQL for database creation and SQL-based analysis, R for exploratory data analysis and Logistic Regression modelling, and Microsoft Power BI for interactive dashboard development.
 
-The project transforms recruitment and candidate-related data into meaningful analytical insights to support data-driven HR and talent acquisition decisions.
+The project aims to understand recruitment patterns, evaluate candidate competencies, examine compensation trends and explore the factors associated with candidate hiring outcomes.
 
 ## 2. Project Objectives
 
 The major objectives of this project are:
 
-- Analyse global AI hiring and recruitment patterns.
-- Understand candidate demographics, education levels, and professional experience.
-- Examine technical skills and assessment performance across AI specialisations.
-- Analyse hiring outcomes across countries, industries, and educational backgrounds.
-- Evaluate expected and offered salary patterns.
-- Understand recruitment process efficiency and hiring rounds.
+- Analyse candidate demographics, education and professional experience.
+- Examine hiring outcomes across different countries and industries.
+- Evaluate technical competencies and candidate assessment scores.
+- Analyse AI specialisations, programming languages and technical skills.
+- Compare expected and offered salary trends.
+- Examine recruitment efficiency and hiring-round patterns.
 - Analyse offer acceptance and hiring outcomes.
-- Perform exploratory data analysis and statistical modelling using R.
-- Develop analytical datasets and reporting views using SQL.
-- Build an interactive five-page Power BI dashboard.
-- Generate meaningful business insights and recommendations for HR decision-making.
+- Apply Logistic Regression to explore candidate hiring outcome prediction.
+- Develop interactive Power BI dashboards for recruitment performance monitoring.
+- Generate meaningful insights to support data-driven HR decisions.
 
 ## 3. Project Workflow
 
 The project follows an end-to-end data analytics workflow.
 
-**Data Understanding:** Examine the original candidate, hiring process, salary, and skills datasets.
+**Data Understanding:** Review and understand the original candidate, hiring, salary and skills datasets.
 
 **Database Preparation:** Create PostgreSQL database tables and establish relationships using primary and foreign keys.
 
-**Data Quality Assessment:** Check missing values, duplicate records, data types, and inconsistent values.
+**Data Quality Assessment:** Identify missing values, duplicate candidate IDs and potential data-quality issues.
 
-**Data Cleaning:** Prepare cleaned views and standardise data for analytical use.
+**Data Cleaning:** Prepare cleaned views and standardise the data for analysis.
 
-**SQL Analysis:** Perform joins, aggregations, CTEs, window functions, and business-oriented analytical queries.
+**SQL Analysis:** Perform joins, aggregations, CTEs, window functions and business-oriented analytical queries.
 
-**Analytical Dataset Preparation:** Develop an integrated Analytical Base Table (ABT) for further analysis.
+**Analytical Dataset Preparation:** Develop an integrated Analytical Base Table (ABT).
 
-**Exploratory Data Analysis:** Examine distributions, patterns, relationships, and trends using R.
+**Exploratory Data Analysis:** Use R to explore candidate profiles, hiring outcomes, skills, salaries and assessment scores.
 
-**Predictive Modelling:** Apply Logistic Regression for predictive analysis, where supported by the project dataset and modelling workflow.
+**Predictive Modelling:** Develop and evaluate a Logistic Regression model for candidate hiring outcome prediction.
 
-**Data Visualisation:** Generate analytical plots and model evaluation visualisations using R.
+**Data Visualisation:** Generate analytical plots and model evaluation visualisations.
 
-**Power BI Development:** Develop five interactive dashboard pages covering executive performance, demographics, skills, compensation, and recruitment outcomes.
+**Power BI Development:** Create five interactive dashboards covering different areas of HR and recruitment analytics.
 
-**Business Insights:** Interpret analytical results and develop recommendations for recruitment and talent acquisition decisions.
+**Business Insights:** Interpret analytical results and develop recommendations for recruitment and talent management.
 
 ## 4. Repository Structure
 
-The repository is organised into the following main sections:
+The repository is organised into the following folders:
 
 ```text
 Global-AI-Hiring-Analytics/
 │
 ├── README.md
 │
+├── Data/
+│   ├── Kaggle ScreenShot.png
+│   └── Raw Data Set From Kaggle.md.txt
+│
 ├── SQL/
 │   ├── Global-AI-Hiring-Analytics SQL Code File.sql
-│   └── Supporting SQL outputs and screenshots
-│
-├── Data/
-│   ├── Raw/
-│   │   ├── global_ai_hiring_candidates.csv
-│   │   ├── hiring_process.csv
-│   │   ├── salary_offers.csv
-│   │   └── skills.csv
-│   │
-│   └── Processed/
-│       └── global_ai_hiring_analytical_dataset.csv
+│   ├── global_ai_hiring_analytical_dataset Cleaned Data Set.csv
+│   └── Global AI Hiring Analytics Dataset 2020-2026/
+│       ├── candidates.csv
+│       ├── hiring_process.csv
+│       ├── salary_offers.csv
+│       └── skills.csv
 │
 ├── R_Scripts/
-│   ├── EDA and Preprocessing Script
-│   └── Predictive Modelling Script
+│   └── R Studio/
+│       ├── 01_eda_and_preprocessing.R
+│       └── 02_predictive_model.R
 │
-├── Model_Results/
-│   └── Model evaluation outputs and plots
-│
-├── Power_BI/
-│   ├── Global_AI_Hiring_Analytics.pbix
-│   └── Dashboard PDF
+├── BI_Dashboard/
+│   ├── Global_AI_Hiring_Analytics_Dashboard.pbix
+│   └── Global_AI_Hiring_Analytics_Dashboard.pdf
 │
 └── Assets/
     ├── dashboard_previews/
@@ -94,348 +98,294 @@ Global-AI-Hiring-Analytics/
     └── sql_output_screenshots/
 ```
 
-*Note: The structure above presents the recommended logical organisation of the project. Refer to the actual repository folders for the complete file listings.*
+*Note: The structure represents the main project files and folders. Refer to the repository for the complete file listing.*
 
 ## 5. Dataset Description
 
-The project uses a Global AI Hiring Analytics dataset covering the 2020–2026 period.
+**Dataset:** Global AI Hiring Analytics Dataset (2020–2026)
 
-The data is organised around four major areas:
+**Source:** Kaggle
 
-| Dataset / Area | Description |
+**Dataset Link:** [Global AI Hiring Analytics Dataset – Kaggle](https://www.kaggle.com/datasets/kuldeepjangra/global-ai-hiring-analytics-dataset-2020-2026)
+
+The project uses four main relational datasets:
+
+| Dataset | Description |
 |---|---|
-| Candidate Information | Candidate demographics, education, experience, and professional background |
-| Hiring Process | Recruitment information, hiring rounds, assessment scores, and hiring outcomes |
-| Salary Offers | Expected salary, offered salary, and compensation-related information |
-| Skills | AI specialisations, programming languages, technical skills, and related competencies |
+| candidates.csv | Candidate demographics, education, experience and professional background |
+| hiring_process.csv | Assessment scores, hiring rounds and hiring outcomes |
+| salary_offers.csv | Expected salary, offered salary and offer acceptance information |
+| skills.csv | AI specialisation, programming languages, cloud platforms and technical skills |
 
-### Important Analytical Variables
+The datasets are integrated through candidate identifiers to prepare a consolidated analytical dataset.
 
-The project includes variables related to:
-
-- Candidate ID, age, gender, country, and city.
-- Education level, university tier, and major.
-- Years of experience and internship count.
-- Technical, coding, aptitude, communication, and interview scores.
-- AI specialisation and primary programming language.
-- Cloud platforms, machine learning frameworks, and Generative AI experience.
-- Expected salary and offered salary.
-- Hiring rounds and hiring outcomes.
-- Offer acceptance.
-
-The integrated analytical dataset is used for SQL analysis, R-based analysis, and Power BI reporting.
-
-**Data Source:** [Add the original dataset source link here.]
+The project also includes a cleaned analytical dataset used for further analysis and reporting.
 
 ## 6. SQL – Database Management and Analysis
 
-PostgreSQL is used for database management, data preparation, and business-oriented analysis.
+PostgreSQL was used for database creation, data preparation and business-oriented analytical queries. pgAdmin 4 was used as the database administration environment.
 
-The SQL workflow covers the following activities:
+### Key SQL Activities
 
-### A. Database and Table Creation
+- Created four relational database tables.
+- Imported the source datasets.
+- Performed initial data exploration.
+- Verified table records and candidate IDs.
+- Checked missing values and duplicate records.
+- Established foreign key relationships.
+- Created cleaned analytical views.
+- Developed an integrated Analytical Base Table (ABT).
+- Performed business analysis using aggregate functions.
+- Applied joins, CTEs and window functions.
+- Created dashboard-oriented SQL views.
 
-- Create the required database tables.
-- Organise candidate, hiring, salary, and skills information.
-- Define suitable data types and table structures.
-- Establish primary key and foreign key relationships.
+### Important SQL Views
 
-### B. Data Exploration and Quality Checks
+| SQL View | Purpose |
+|---|---|
+| `vw_clean_candidates` | Cleaned candidate information |
+| `vw_clean_hiring` | Cleaned hiring and assessment information |
+| `vw_clean_salary` | Cleaned salary and offer information |
+| `vw_clean_skills` | Cleaned technical skills information |
+| `vw_global_ai_hiring_abt` | Integrated analytical base table |
+| `vw_hiring_kpi` | Recruitment KPI analysis |
+| `vw_country_dashboard` | Country-wise hiring analysis |
+| `vw_yearly_dashboard` | Year-wise hiring analysis |
+| `vw_skills_dashboard` | Skills and competency analysis |
 
-- Inspect table structures and sample records.
-- Check total records and unique candidate IDs.
-- Identify duplicate records.
-- Examine missing values.
-- Validate important numeric and categorical fields.
+The SQL workflow prepares structured analytical outputs for further statistical analysis and Power BI reporting.
 
-### C. Data Cleaning
+## 7. R – Exploratory Data Analysis
 
-- Prepare cleaned analytical views.
-- Handle missing and inconsistent values where required.
-- Standardise data for further analysis.
-- Prepare related datasets for integration.
+R and RStudio were used to examine the analytical dataset and identify patterns in candidate characteristics and recruitment outcomes.
 
-### D. Analytical Base Table (ABT)
+### Key EDA Activities
 
-Develop an integrated Analytical Base Table by combining relevant candidate, hiring, salary, and skills information.
+- Examined dataset structure and summary statistics.
+- Analysed missing values and duplicate records.
+- Explored candidate demographic distributions.
+- Analysed country-wise and industry-wise hiring patterns.
+- Examined education and professional experience.
+- Evaluated technical and assessment score distributions.
+- Analysed salary expectations and offered salaries.
+- Explored AI specialisations and programming languages.
+- Examined relationships between numerical variables.
+- Generated statistical summaries and visualisations.
 
-The ABT serves as the main analytical dataset for subsequent R analysis and Power BI reporting.
+### R Visualisation Outputs
 
-### E. Business Analysis
+The EDA workflow generates graphical outputs to support the interpretation of recruitment data.
 
-SQL analysis covers:
+These visualisations are available in the `Assets/r_model_plots/` folder.
 
-- Candidate and hiring outcome analysis.
-- Country-wise hiring analysis.
-- Industry-wise hiring performance.
-- Education and experience-related hiring patterns.
-- Salary and compensation analysis.
-- Skills and assessment performance.
-- Recruitment process and hiring rounds.
-- KPI calculations and dashboard reporting views.
+## 8. Predictive Modelling – Logistic Regression
 
-### F. Advanced SQL Techniques
+A Logistic Regression model was developed to explore the prediction of candidate hiring outcomes.
 
-The project uses SQL concepts such as:
+**Model Objective:** Estimate the probability of a candidate being hired based on selected candidate-related variables.
 
-- Joins
-- Aggregate functions
-- GROUP BY and HAVING
-- Common Table Expressions (CTEs)
-- CASE statements
-- Window functions
-- Ranking functions
-- Analytical views
+**Target Variable:** Hiring outcome.
 
-## 7. R – Exploratory Data Analysis and Predictive Modelling
+### Model Development Process
 
-R is used to examine the analytical dataset, identify patterns, generate visualisations, and perform predictive analysis.
+- Prepared the analytical modelling dataset.
+- Selected relevant predictor variables.
+- Prepared the target variable.
+- Converted categorical variables into appropriate formats.
+- Handled missing observations as part of model preparation.
+- Divided the dataset into training and testing subsets using an 80:20 split.
+- Trained the Logistic Regression model.
+- Generated hiring outcome probabilities and predictions.
+- Evaluated the model using classification metrics.
 
-### A. Exploratory Data Analysis (EDA)
+### Model Evaluation Metrics
 
-The EDA workflow includes:
-
-- Understanding dataset structure and summary statistics.
-- Examining missing values and duplicate records.
-- Analysing candidate demographics.
-- Exploring education and professional experience.
-- Analysing assessment scores and technical competencies.
-- Examining hiring outcomes.
-- Exploring salary-related patterns.
-- Visualising important categorical and numerical variables.
-
-### B. Data Visualisation
-
-R-generated visualisations support the interpretation of the analytical dataset.
-
-The outputs include exploratory plots and model-related visualisations saved as project assets.
-
-### C. Predictive Modelling – Logistic Regression
-
-Logistic Regression is used as a classification technique to examine hiring-related outcomes.
-
-The modelling workflow includes:
-
-- Preparing the modelling dataset.
-- Selecting relevant variables.
-- Preparing the target variable.
-- Splitting the data into training and testing sets.
-- Fitting the Logistic Regression model.
-- Generating predictions.
-- Evaluating model performance.
-
-### D. Model Evaluation
-
-The model evaluation workflow includes relevant classification assessment techniques such as:
+The model evaluation process includes:
 
 - Confusion Matrix
 - Accuracy
 - Precision
 - Recall
 - ROC Curve
-- ROC-AUC, where calculated
+- Area Under the ROC Curve (AUC)
 
-The results should be interpreted based on the actual model evaluation outputs.
+The evaluation results should be interpreted using the actual outputs generated by the R modelling script. Predictive performance should not be assumed without reviewing the test results.
 
-## 8. Power BI – Interactive Business Intelligence Dashboard
+## 9. Power BI – Interactive HR Analytics Dashboard
 
-Microsoft Power BI is used to develop an interactive five-page dashboard for analysing global AI recruitment and hiring performance.
+An interactive five-page Power BI dashboard was developed to present recruitment and hiring insights.
 
-The dashboard combines key performance indicators, charts, comparisons, and interactive filters.
+### Dashboard 1: Executive Overview
 
-### Page 1: Executive Overview
+**Objective:** Provide a consolidated overview of global AI hiring performance.
 
-**Objective:** Provide a consolidated overview of candidate and hiring performance.
+Key analytical areas:
 
-Key analysis:
+- Total applicants.
+- Total hired candidates.
+- Hiring rate.
+- Hiring distribution across countries.
+- Hiring outcomes across industries.
+- Overall recruitment performance.
 
-- Total Candidates
-- Total Hired
-- Hiring Rate
-- Candidate distribution
-- Country-wise hiring performance
-- Gender-wise hiring analysis
-- Overall recruitment indicators
+### Dashboard 2: Candidate Demographics & Education
 
-**Business Purpose:** Help management understand the overall recruitment situation and monitor key hiring indicators.
+**Objective:** Understand candidate profiles and educational backgrounds.
 
-### Page 2: Candidate Demographics & Education
+Key analytical areas:
 
-**Objective:** Understand the demographic and educational characteristics of candidates.
-
-Key analysis:
-
-- Candidate distribution by gender.
+- Candidate gender distribution.
 - Country-wise candidate distribution.
 - Education-level distribution.
 - University-tier analysis.
-- Candidate education and hiring outcomes.
-- Demographic hiring comparisons.
+- Hiring outcomes across demographic and educational groups.
 
-**Business Purpose:** Help HR teams understand the candidate pool and examine how educational and demographic characteristics relate to hiring outcomes.
+### Dashboard 3: Skills & Competency Analytics
 
-### Page 3: Skills & Competency Analytics
+**Objective:** Evaluate candidate technical capabilities and assessment performance.
 
-**Objective:** Examine technical capabilities and assessment performance among candidates.
+Key analytical areas:
 
-Key analysis:
-
-- Average Technical Score.
-- Average Coding Score.
-- Average Aptitude Score.
-- Average Communication Score.
-- Average Interview Score.
-- Assessment score comparisons.
+- Average technical assessment scores.
+- Coding, aptitude and communication scores.
+- Interview performance.
 - AI specialisation analysis.
 - Programming language distribution.
-- Skills and hiring outcome comparisons.
+- Skills and competency comparisons.
 
-**Business Purpose:** Support the evaluation of candidate competencies and understand skill-related hiring patterns.
+### Dashboard 4: Salary & Compensation Analytics
 
-### Page 4: Salary & Compensation Analytics
+**Objective:** Examine compensation patterns and salary differences.
 
-**Objective:** Analyse salary expectations, compensation offers, and salary differences.
+Key analytical areas:
 
-Key analysis:
+- Average expected salary.
+- Average offered salary.
+- Salary difference.
+- Maximum and minimum offered salary.
+- Salary comparison across industries.
+- Country-wise compensation analysis.
+- Salary patterns by experience and work preference.
 
-- Average Expected Salary.
-- Average Offered Salary.
-- Salary Difference.
-- Maximum Offered Salary.
-- Minimum Offered Salary.
-- Expected vs Offered Salary by Industry.
-- Average Offered Salary by Country.
-- Salary analysis by years of experience.
-- Salary comparisons by hiring outcomes and work preference.
+### Dashboard 5: Recruitment Process & Hiring Outcomes
 
-**Business Purpose:** Help HR teams understand compensation patterns and evaluate salary expectations against offered compensation.
+**Objective:** Analyse recruitment efficiency and hiring outcomes.
 
-### Page 5: Recruitment Process & Hiring Outcomes Analytics
+Key analytical areas:
 
-**Objective:** Examine recruitment efficiency and hiring outcomes across different candidate groups.
-
-Key analysis:
-
-- Total Applicants.
-- Total Hired.
-- Hiring Rate.
-- Gender Hiring Rate.
-- Offer Acceptance Rate.
-- Average Hiring Rounds.
-- Total Offers Accepted.
 - Recruitment hiring funnel.
 - Candidate distribution by hiring rounds.
 - Country-wise hiring rate.
+- Industry-wise hiring rate.
 - Hiring outcomes by education level.
 - Hiring outcomes by experience group.
-- Average hiring rounds by industry.
+- Average hiring rounds.
 
-**Business Purpose:** Help HR teams understand recruitment outcomes, hiring patterns, and offer acceptance across different candidate segments.
+The dashboards include interactive filters to support different recruitment perspectives and comparisons.
 
-### Interactive Dashboard Features
+## 10. Dashboard Previews
 
-The dashboard includes interactive filters for available dimensions such as:
+The following images provide a visual overview of the five Power BI dashboard pages.
 
-- Application Year
-- Country
-- Gender
-- Company Industry
-- Education Level
-- AI Specialisation
+### 1. Executive Overview
 
-These filters allow users to explore hiring performance across different segments.
+![Executive Overview](Assets/dashboard_previews/01_Executive_Overview.png)
 
-## 9. Project Assets and Visual Outputs
+### 2. Candidate Demographics & Education
 
-The Assets folder contains supporting visual resources generated throughout the project.
+![Candidate Demographics and Education](Assets/dashboard_previews/02_Candidate_Demographics_Education.png)
 
-| Folder | Contents |
+### 3. Skills & Competency Analytics
+
+![Skills and Competency Analytics](Assets/dashboard_previews/03_Skills_Competency_Analytics.png)
+
+### 4. Salary & Compensation Analytics
+
+![Salary and Compensation Analytics](Assets/dashboard_previews/04_Salary_Compensation_Analytics.png)
+
+### 5. Recruitment Process & Hiring Outcomes
+
+![Recruitment Process and Hiring Outcomes](Assets/dashboard_previews/05_Recruitment_Hiring_Outcomes.png)
+
+*Ensure that the image filenames match the actual files uploaded in the dashboard_previews folder.*
+
+## 11. Key Business Analysis Areas
+
+The project explores the following recruitment-related business questions:
+
+| Analytical Area | Business Question |
 |---|---|
-| dashboard_previews | Screenshots of the five Power BI dashboard pages |
-| r_model_plots | EDA charts and predictive modelling visualisations |
-| sql_output_screenshots | SQL query outputs and execution evidence |
+| Candidate Demographics | How are candidates distributed across different demographic groups? |
+| Education Analytics | How do hiring outcomes vary across education levels? |
+| Skills Analytics | How do technical competencies vary across AI specialisations? |
+| Assessment Analytics | How do candidate assessment scores compare? |
+| Salary Analytics | How do expected and offered salaries differ? |
+| Recruitment Efficiency | How are candidates distributed across hiring rounds? |
+| Hiring Outcomes | How do hiring outcomes vary by country, industry and experience? |
+| Predictive Analytics | Can selected candidate characteristics help estimate hiring outcomes? |
 
-These resources help reviewers understand the analytical workflow and inspect the project's visual outputs without opening every source file.
+## 12. Business Value & Recommendations
 
-## 10. Key Analytical Areas
+The project provides analytical perspectives that can support HR and recruitment decision-making.
 
-| Analytical Area | Main Focus |
-|---|---|
-| Recruitment Analytics | Applicants, hiring outcomes, and hiring rates |
-| Candidate Analytics | Demographics, education, and experience |
-| Skills Analytics | Technical competencies and assessment scores |
-| Compensation Analytics | Expected salary and offered salary |
-| Hiring Process Analytics | Hiring rounds and offer acceptance |
-| Predictive Analytics | Classification-based hiring analysis |
-| Business Intelligence | Interactive KPI monitoring and dashboards |
+1. **Recruitment Performance Monitoring:** Use hiring KPIs and recruitment outcome analysis to monitor recruitment performance across different segments.
 
-## 11. Business Recommendations
+2. **Skills-Based Recruitment:** Examine technical assessment results and AI specialisations to understand candidate competency patterns.
 
-The following recommendations represent areas where the project analysis can support HR decision-making. They should be interpreted in the context of the available dataset.
+3. **Compensation Planning:** Compare expected and offered salaries across industries, countries and experience groups to support compensation analysis.
 
-1. **Improve candidate assessment:** Use technical, coding, aptitude, communication, and interview scores together to understand candidate competencies.
-2. **Strengthen skills-based recruitment:** Examine AI specialisation and technical skill patterns when planning recruitment requirements.
-3. **Review compensation practices:** Compare expected and offered salaries across industries, countries, and experience groups.
-4. **Monitor recruitment efficiency:** Track hiring rates, hiring rounds, and offer acceptance to identify potential recruitment process improvement areas.
-5. **Use data-driven workforce planning:** Combine candidate availability, skills, experience, and hiring outcomes to support talent acquisition planning.
-6. **Improve candidate experience:** Examine recruitment outcomes and offer acceptance patterns to identify areas requiring further investigation.
+4. **Candidate Segmentation:** Analyse hiring outcomes across education, experience and demographic groups to identify patterns requiring further investigation.
 
-## 12. Project Limitations
+5. **Recruitment Process Improvement:** Examine hiring rounds and offer acceptance information to understand recruitment process outcomes.
 
-- The project is based on the supplied secondary dataset.
-- Findings are limited to the variables and records available in the dataset.
-- Observed associations should not be interpreted as causal relationships.
-- Hiring outcomes and offer acceptance depend on the definitions and values recorded in the source data.
-- Predictive model performance should be evaluated using the actual test-set results.
-- The analysis should not automatically be generalised to the entire global AI employment market.
+6. **Evidence-Based Hiring Analysis:** Use predictive modelling as an exploratory analytical approach, supported by appropriate model evaluation and responsible interpretation.
 
-## 13. How to Explore the Project
+## 13. Limitations
 
-Follow these steps to review the complete project:
+- The project uses a secondary dataset obtained from Kaggle.
+- Findings depend on the quality, coverage and structure of the supplied dataset.
+- Observed relationships do not establish causal relationships.
+- Predictive modelling results depend on the selected variables and evaluation methodology.
+- Model performance should be interpreted using actual test-set evaluation results.
+- The analysis should not be treated as a replacement for professional recruitment judgement.
+- Hiring-related demographic patterns should be interpreted carefully and should not be used to justify discriminatory recruitment decisions.
 
-1. Start with the Data folder to understand the source and analytical datasets.
-2. Explore the SQL folder to review database creation, data cleaning, and analytical queries.
-3. Review the R_Scripts folder to examine exploratory analysis and predictive modelling.
-4. Explore the Model_Results and Assets folders to view analytical outputs and visualisations.
-5. Open the Power_BI folder to access the Power BI project file and dashboard PDF.
-6. Review the five dashboard previews to understand the business intelligence outputs.
+## 14. How to Explore This Project
 
-## 14. Project Outcomes
+Follow these steps to explore the complete project:
 
-This project demonstrates an integrated data analytics workflow combining database management, data preparation, exploratory analysis, predictive modelling, and business intelligence.
+1. Open the `Data/` folder to review the dataset source information.
+2. Explore the `SQL/` folder to understand database creation, data cleaning and analytical queries.
+3. Review the `R_Scripts/` folder to examine exploratory analysis and Logistic Regression modelling.
+4. Explore `Assets/r_model_plots/` to view R-generated visualisations.
+5. Review `Assets/sql_output_screenshots/` to examine SQL execution evidence.
+6. Open the Power BI PDF to review all five dashboard pages.
+7. Open the `.pbix` file using Microsoft Power BI Desktop for interactive analysis.
 
-The completed project includes:
+**Note:** The R scripts may require updating the input dataset file path to match the location of the project on your computer before execution.
 
-- PostgreSQL database creation and management.
-- Data-quality assessment and cleaning.
-- Relational data integration.
-- SQL-based analytical queries and reporting views.
-- An integrated Analytical Base Table.
-- Exploratory Data Analysis using R.
-- Logistic Regression-based predictive analysis.
-- Model evaluation and visualisation.
-- A five-page interactive Power BI dashboard.
-- Business-oriented insights and recommendations.
+## 15. Conclusion
 
-## 15. Tools and Technologies
+Global AI Hiring Analytics demonstrates an end-to-end Business Analytics workflow that combines SQL, R and Microsoft Power BI to examine recruitment trends, candidate competencies, compensation patterns and hiring outcomes.
 
-| Technology | Purpose |
-|---|---|
-| PostgreSQL | Database management and SQL analysis |
-| pgAdmin 4 | Database administration |
-| R | Exploratory data analysis and modelling |
-| RStudio | R development environment |
-| Microsoft Power BI | Interactive dashboard development |
-| GitHub | Project documentation and version control |
+The project brings together relational database management, data cleaning, exploratory data analysis, predictive modelling and interactive visualisation.
+
+It highlights how structured data analysis can support a better understanding of recruitment processes and contribute to evidence-based human resource management decisions.
 
 ---
 
-**Project Title:** Global AI Hiring Analytics
+### Project Information
 
-**Project By:** Roshni Sharma
+**Project Title:** Global AI Hiring Analytics (2020–2026)
+
+**Domain:** Human Resource Analytics | Business Analytics
 
 **Programme:** MBA
 
-**Specialisation:** Business Analytics and Human Resource Management
+**Specialisation:** Business Analytics & Human Resource Management
 
-**Project Type:** Academic End-to-End Data Analytics Project
+**Tools & Technologies:** PostgreSQL | pgAdmin 4 | R | RStudio | Microsoft Power BI | GitHub
+
+**Project Type:** End-to-End Academic Business Analytics Project
+
+**Author:** Roshni Sharma
