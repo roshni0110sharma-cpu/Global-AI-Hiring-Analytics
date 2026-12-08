@@ -1,5 +1,3 @@
-# Global-AI-Hiring-Analytics
-End-to-End HR Analytics Project using SQL, R and Power BI
 # Global AI Hiring Analytics
 
 An End-to-End Data Analytics Project using PostgreSQL, R, and Microsoft Power BI
