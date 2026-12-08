@@ -8,12 +8,7 @@ The dashboard provides an interactive business intelligence solution to analyze 
 
 It transforms the processed hiring data into meaningful visual insights through KPI cards, charts, filters, and interactive visualizations to support data-driven decision-making.
 
-## Dashboard Files
-
-## Dashboard Access
-
-**Live Power BI Dashboard:**  
-[Open Interactive Power BI Dashboard](PASTE_YOUR_PUBLISHED_POWER_BI_LINK_HERE)
+## Dashboard Files/Access
 
 **Dashboard PDF Preview:**  
 [View Global AI Hiring Analytics PDF](Global_AI_Hiring_Analytics_Dashboard.pdf)
