@@ -14,8 +14,6 @@ It transforms the processed hiring data into meaningful visual insights through 
 - `Global_AI_Hiring_Analytics.pdf`: PDF export of the Power BI dashboard containing all five analytical pages.
 - `README.md`: Dashboard documentation.
 
-*Note: The filenames above are suggested names. Replace them with the exact filenames available in this folder if they are different.*
-
 ## Dashboard Pages
 
 The dashboard consists of five analytical pages, each designed to explore a different aspect of global AI hiring.
