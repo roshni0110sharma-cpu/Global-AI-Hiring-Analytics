@@ -4,7 +4,7 @@ This folder contains the original CSV datasets used in the Global AI Hiring Anal
 
 ## Dataset Files
 
-1. [candidates.csv](<Data/Raw Data set\Global AI Hiring Analytics Dataset 2020-2026 Unzip Raw Data Set/candidates.csv>) – Contains candidate demographic, educational, experience, and technical background information.
+1. [candidates.csv](<Global AI Hiring Analytics Dataset 2020-2026 Unzip Raw Data Set/candidates.csv>) – Contains candidate demographic, educational, experience, and technical background information.
 2. [hiring_process.csv](<Global AI Hiring Analytics Dataset 2020-2026 Multi-File/hiring_process.csv>) – Contains recruitment process details and candidate hiring outcomes.
 3. [salary_offers.csv](<Global AI Hiring Analytics Dataset 2020-2026 Multi-File/salary_offers.csv>) – Contains salary offers and compensation-related information.
 4. [skills.csv](<Global AI Hiring Analytics Dataset 2020-2026 Multi-File/skills.csv>) – Contains candidate skills, programming languages, AI specializations, and technical competencies.
