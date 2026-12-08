@@ -2,9 +2,9 @@
 
 ## Overview
 
-This folder contains visualizations generated during Exploratory Data Analysis (EDA), statistical analysis, and predictive modelling for the **Global AI Hiring Analytics (2020–2026)** project.
+This folder contains the visualizations generated during Exploratory Data Analysis (EDA), statistical analysis, candidate hiring analysis, and predictive modelling for the **Global AI Hiring Analytics (2020–2026)** project.
 
-These visualizations help identify important patterns, trends, relationships, and insights related to candidate demographics, technical skills, salary distribution, and recruitment outcomes.
+These visualizations help identify important patterns, trends, distributions, and relationships in global AI hiring data. They also provide visual insights into candidate characteristics, technical competencies, salary patterns, and hiring outcomes.
 
 ## Visualization Files
 
@@ -12,136 +12,156 @@ These visualizations help identify important patterns, trends, relationships, an
 
 **File:** `01_hiring_distribution.png`
 
+[View Hiring Outcome Distribution](01_hiring_distribution.png)
+
 ![Hiring Outcome Distribution](01_hiring_distribution.png)
 
 **Description:**
 
-- Shows the distribution of hired and not-hired candidates.
-- Helps understand the overall hiring outcome pattern.
-- Supports the analysis of recruitment success.
+- Shows the distribution of hired and non-hired candidates.
+- Compares the number of candidates across hiring outcomes.
+- Helps understand the overall hiring outcome distribution.
 
 ### 2. Country-wise Candidate Analysis
 
 **File:** `02_country_analysis.png`
 
-![Country Analysis](02_country_analysis.png)
+[View Country-wise Candidate Analysis](02_country_analysis.png)
+
+![Country-wise Candidate Analysis](02_country_analysis.png)
 
 **Description:**
 
 - Displays the top 10 countries based on candidate volume.
+- Compares candidate distribution across countries.
 - Helps identify countries contributing the highest number of applicants.
-- Supports geographical candidate distribution analysis.
 
 ### 3. Experience Distribution by Hiring Outcome
 
 **File:** `03_experience_analysis.png`
 
+[View Experience Analysis](03_experience_analysis.png)
+
 ![Experience Analysis](03_experience_analysis.png)
 
 **Description:**
 
-- Shows candidate experience distribution according to hiring outcomes.
-- Helps examine the relationship between work experience and hiring status.
-- Supports experience-based recruitment analysis.
+- Shows candidate experience distribution based on hiring outcomes.
+- Compares years of experience between hired and non-hired candidates.
+- Helps examine the relationship between professional experience and hiring outcomes.
 
 ### 4. Technical Score vs Hiring Outcome
 
 **File:** `04_technical_score.png`
+
+[View Technical Score Analysis](04_technical_score.png)
 
 ![Technical Score Analysis](04_technical_score.png)
 
 **Description:**
 
 - Compares technical assessment scores across hiring outcomes.
-- Helps examine differences in technical performance between hired and not-hired candidates.
-- Supports candidate competency analysis.
+- Uses boxplot visualization to examine score distributions.
+- Helps understand differences in technical scores between hired and non-hired candidates.
 
 ### 5. Offered Salary Distribution
 
 **File:** `05_salary_distribution.png`
+
+[View Salary Distribution](05_salary_distribution.png)
 
 ![Salary Distribution](05_salary_distribution.png)
 
 **Description:**
 
 - Displays the distribution of salaries offered to candidates.
-- Helps understand salary patterns and compensation ranges.
-- Supports salary and compensation analysis.
+- Examines salary frequency across different compensation levels.
+- Supports understanding of compensation patterns in AI hiring.
 
 ### 6. AI Specialization Distribution
 
 **File:** `06_ai_specialization.png`
 
-![AI Specialization](06_ai_specialization.png)
+[View AI Specialization Analysis](06_ai_specialization.png)
+
+![AI Specialization Analysis](06_ai_specialization.png)
 
 **Description:**
 
 - Shows the distribution of candidates across AI specializations.
-- Helps identify popular AI domains among applicants.
-- Supports AI talent and specialization analysis.
+- Compares candidate counts across different specialization areas.
+- Helps identify the most common AI specialization backgrounds.
 
 ### 7. Programming Language Analysis
 
 **File:** `07_programming_languages.png`
 
-![Programming Languages](07_programming_languages.png)
+[View Programming Language Analysis](07_programming_languages.png)
+
+![Programming Language Analysis](07_programming_languages.png)
 
 **Description:**
 
 - Displays the most common primary programming languages among candidates.
-- Helps identify important programming skills in the candidate pool.
-- Supports technical skill analysis.
+- Compares candidate counts across programming languages.
+- Helps understand programming skill patterns in the AI talent pool.
 
-### 8. Correlation Matrix
+### 8. Numeric Correlation Matrix
 
 **File:** `08_correlation_matrix.png`
+
+[View Correlation Matrix](08_correlation_matrix.png)
 
 ![Correlation Matrix](08_correlation_matrix.png)
 
 **Description:**
 
-- Displays correlations between numerical variables.
-- Helps identify relationships among candidate and hiring-related attributes.
-- Supports statistical analysis and predictor exploration.
+- Displays correlations between numerical variables in the analytical dataset.
+- Helps identify relationships among candidate and hiring-related variables.
+- Supports statistical analysis and understanding of variable relationships.
 
 ### 9. Year-wise Hiring Applications Trend
 
 **File:** `09_yearly_trend.png`
 
+[View Yearly Hiring Trend](09_yearly_trend.png)
+
 ![Yearly Hiring Trend](09_yearly_trend.png)
 
 **Description:**
 
-- Displays application trends across the years 2020–2026.
-- Helps examine changes in candidate application volume over time.
-- Supports year-wise hiring trend analysis.
+- Displays yearly application trends from 2020 to 2026.
+- Shows changes in candidate application volume over time.
+- Helps understand the development of global AI hiring activity.
 
 ### 10. Logistic Regression ROC Curve
 
 **File:** `10_roc_curve.png`
 
-![ROC Curve](10_roc_curve.png)
+[View Logistic Regression ROC Curve](10_roc_curve.png)
+
+![Logistic Regression ROC Curve](10_roc_curve.png)
 
 **Description:**
 
-- Displays the Receiver Operating Characteristic (ROC) curve of the Logistic Regression model.
-- Helps evaluate the model's ability to distinguish between hired and not-hired candidates.
-- Supports predictive model performance evaluation through ROC-AUC analysis.
+- Presents the ROC curve generated by the Logistic Regression model.
+- Evaluates the model's ability to distinguish between hired and non-hired candidates.
+- Supports predictive model evaluation through ROC and AUC analysis.
 
 ## Summary
 
-The visualizations provide analytical insights into:
+The R visualizations provide analytical insights into:
 
 1. Hiring outcome distribution.
 2. Country-wise candidate volume.
-3. Candidate experience and hiring outcomes.
-4. Technical assessment performance.
+3. Experience distribution by hiring outcome.
+4. Technical assessment scores.
 5. Offered salary distribution.
-6. AI specialization trends.
+6. AI specialization patterns.
 7. Programming language distribution.
-8. Relationships between numerical variables.
+8. Correlations between numerical variables.
 9. Year-wise application trends.
-10. Logistic Regression model evaluation.
+10. Logistic Regression model performance through ROC analysis.
 
 ## Technologies Used
 
@@ -153,13 +173,8 @@ The visualizations provide analytical insights into:
 
 ## Important Notes
 
-- All visualizations are generated using the R scripts developed for this project.
-- PNG files can be viewed directly through GitHub.
-- These plots support the interpretation of EDA findings and predictive modelling results.
-- The visualizations are based on the analytical dataset prepared during the SQL stage.
-
-## Project Outcome
-
-The R visualizations provide a graphical understanding of global AI hiring patterns, candidate characteristics, salary trends, and technical competencies.
-
-They also support the evaluation of the Logistic Regression model and provide additional analytical evidence for the overall Global AI Hiring Analytics project.
+- All visualization files are generated through the R scripts.
+- PNG images are provided for viewing analytical results directly on GitHub.
+- The first nine visualizations are generated during Exploratory Data Analysis.
+- The tenth visualization is generated during Logistic Regression predictive modelling.
+- These visualizations support the interpretation of findings from the Global AI Hiring Analytics project.
