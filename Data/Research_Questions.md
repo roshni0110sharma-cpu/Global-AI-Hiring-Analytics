@@ -1,45 +1,51 @@
-# Project Objectives
+# Research Questions
 
 ## Global AI Hiring Analytics (2020–2026)
 
-### Main Objective
+This project investigates the following research questions using the available candidate, hiring, salary, and skills datasets.
 
-To analyse global AI hiring patterns by examining candidate demographics, educational qualifications, professional experience, technical competencies, salary offers, and recruitment outcomes, and to identify factors associated with successful hiring.
+### 1. Candidate Demographics
 
-### Supporting Objectives
+1. Which countries contribute the highest number of AI candidates?
+2. How are candidates distributed across different age groups and gender categories?
+3. What demographic patterns can be observed in the candidate population?
 
-1. **Candidate Demographics Analysis**
+### 2. Education and Experience
 
-   To analyse candidate distribution across countries, age groups, and gender categories.
+4. Which educational qualifications are most common among AI candidates?
+5. Which academic majors are most represented?
+6. How does professional experience vary across candidates?
+7. What relationship exists between experience and hiring outcomes?
 
-2. **Education Analysis**
+### 3. Skills and Competencies
 
-   To examine candidate educational qualifications, academic backgrounds, and areas of specialization.
+8. Which AI specializations are most common among candidates?
+9. Which programming languages are most frequently represented?
+10. What are the most commonly represented cloud platforms and machine learning frameworks?
+11. How are Generative AI projects and LLM experience distributed among candidates?
+12. How do technical assessment scores vary across candidate groups?
 
-3. **Skills and Competency Analysis**
+### 4. Salary and Compensation
 
-   To identify commonly represented AI specializations, programming languages, cloud platforms, machine learning frameworks, and Generative AI competencies.
+13. How are salary offers distributed across candidates?
+14. How do salary offers vary by experience, education, country, and AI specialization?
+15. What compensation patterns can be observed among hired and non-hired candidates?
 
-4. **Experience Analysis**
+### 5. Recruitment and Hiring Outcomes
 
-   To understand how professional experience, internships, projects, and technical assessments vary across candidate groups.
+16. What proportion of candidates successfully progress to hiring?
+17. How do recruitment outcomes vary across candidate categories?
+18. What patterns can be observed in offer acceptance and rejection?
+19. Which recruitment stages may show potential bottlenecks?
 
-5. **Salary and Compensation Analysis**
+### 6. Predictive Analytics
 
-   To analyse salary offer distributions and compare compensation patterns across relevant candidate categories.
+20. Which candidate attributes are associated with successful hiring outcomes?
+21. How effectively can Logistic Regression classify hiring outcomes using available candidate attributes?
+22. What insights can predictive modelling provide for recruitment decision-making?
 
-6. **Recruitment and Hiring Outcomes**
+### Overall Research Focus
 
-   To examine hiring outcomes, recruitment stages, offer statuses, and acceptance patterns where available.
+To understand the patterns and relationships within global AI recruitment data and identify insights that may support better talent acquisition, candidate evaluation, compensation planning, and recruitment strategies.
 
-7. **Predictive Modelling**
-
-   To develop a Logistic Regression model to examine candidate attributes associated with the probability of a successful hiring outcome.
-
-8. **Business Intelligence Reporting**
-
-   To develop interactive Power BI dashboards that communicate key recruitment KPIs, trends, and analytical findings.
-
-### Expected Outcome
-
-The project aims to generate meaningful insights that can support recruitment planning, talent acquisition strategies, candidate evaluation, compensation analysis, and data-driven HR decision-making.
+**Note:** Research questions are investigated only where the required variables are available and sufficiently defined in the supplied datasets.
