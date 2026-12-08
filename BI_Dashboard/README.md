@@ -13,17 +13,13 @@ It transforms the processed hiring data into meaningful visual insights through 
 ## Dashboard Access
 
 **Live Power BI Dashboard:**  
-[Open Interactive Power BI Dashboard](PASTE_YOUR_LIVE_POWER_BI_LINK_HERE)
+[Open Interactive Power BI Dashboard](PASTE_YOUR_PUBLISHED_POWER_BI_LINK_HERE)
 
 **Dashboard PDF Preview:**  
-[View Global AI Hiring Analytics PDF](PASTE_YOUR_GITHUB_PDF_LINK_HERE)
+[View Global AI Hiring Analytics PDF](Global_AI_Hiring_Analytics_Dashboard.pdf)
 
 **Power BI Project File:**  
-[Download Power BI Dashboard (.pbix)](PASTE_YOUR_GITHUB_PBIX_LINK_HERE)
-
-- `Global_AI_Hiring_Analytics.pbix`: Editable Power BI dashboard project file.
-- `Global_AI_Hiring_Analytics.pdf`: PDF export of the Power BI dashboard containing all five analytical pages.
-- `README.md`: Dashboard documentation.
+[Download Power BI Dashboard (.pbix)](Global_AI_Hiring_Analytics_Dashboard.pbix)
 
 ## Dashboard Pages
 
