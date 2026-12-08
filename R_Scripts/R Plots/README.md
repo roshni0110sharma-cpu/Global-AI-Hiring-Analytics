@@ -12,8 +12,6 @@ These visualizations help identify important patterns, trends, distributions, an
 
 **File:** `01_hiring_distribution.png`
 
-[View Hiring Outcome Distribution](01_hiring_distribution.png)
-
 ![Hiring Outcome Distribution](01_hiring_distribution.png)
 
 **Description:**
