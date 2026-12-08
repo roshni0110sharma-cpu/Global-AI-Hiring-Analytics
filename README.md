@@ -289,23 +289,23 @@ The following images provide a visual overview of the five Power BI dashboard pa
 
 ### 1. Executive Overview
 
-![Executive Overview](Assets/dashboard_previews/01_Executive_Overview.png)
+![Executive Overview](Assets/dashboard_previews/Executive_Overview.png)
 
 ### 2. Candidate Demographics & Education
 
-![Candidate Demographics and Education](Assets/dashboard_previews/02_Candidate_Demographics_Education.png)
+![Candidate Demographics and Education](Assets/dashboard_previews/Candidate_Demographics_Education.png)
 
 ### 3. Skills & Competency Analytics
 
-![Skills and Competency Analytics](Assets/dashboard_previews/03_Skills_Competency_Analytics.png)
+![Skills and Competency Analytics](Assets/dashboard_previews/Skills_Competency_Analytics.png)
 
 ### 4. Salary & Compensation Analytics
 
-![Salary and Compensation Analytics](Assets/dashboard_previews/04_Salary_Compensation_Analytics.png)
+![Salary and Compensation Analytics](Assets/dashboard_previews/Salary_Compensation_Analytics.png)
 
 ### 5. Recruitment Process & Hiring Outcomes
 
-![Recruitment Process and Hiring Outcomes](Assets/dashboard_previews/05_Recruitment_Hiring_Outcomes.png)
+![Recruitment Process and Hiring Outcomes](Assets/dashboard_previews/Recruitment_Hiring_Outcomes.png)
 
 *Ensure that the image filenames match the actual files uploaded in the dashboard_previews folder.*
 
