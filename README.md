@@ -287,27 +287,27 @@ The dashboards include interactive filters to support different recruitment pers
 
 The following images provide a visual overview of the five Power BI dashboard pages.
 
-### 1. Executive Overview
+Dashboard 1: Executive Overview
+Provides a high-level overview of candidate hiring, recruitment performance and key hiring KPIs.
+Dashboard 2: Candidate Demographics & Education
+Explores candidate distribution based on demographic and educational characteristics.
+Dashboard 3: Skills & Competency Analytics
+Analyzes technical competencies, assessment scores, AI specializations and programming skills.
+Dashboard 4: Salary & Compensation Analytics
+Examines expected salaries, offered salaries, salary differences and compensation patterns.
+Dashboard 5: Recruitment Process & Hiring Outcomes
+Analyzes recruitment efficiency, hiring rounds, offer acceptance and hiring outcomes across experience and education groups.
+Dashboard Previews
+1. Executive Overview
 
-![Executive Overview](Assets/dashboard_previews/Executive_Overview.png)
+2. Candidate Demographics & Education
 
-### 2. Candidate Demographics & Education
+3. Skills & Competency Analytics
 
-![Candidate Demographics and Education](Assets/dashboard_previews/Candidate_Demographics_Education.png)
+4. Salary & Compensation Analytics
 
-### 3. Skills & Competency Analytics
+5. Recruitment & Hiring Outcomes
 
-![Skills and Competency Analytics](Assets/dashboard_previews/Skills_Competency_Analytics.png)
-
-### 4. Salary & Compensation Analytics
-
-![Salary and Compensation Analytics](Assets/dashboard_previews/Salary_Compensation_Analytics.png)
-
-### 5. Recruitment Process & Hiring Outcomes
-
-![Recruitment Process and Hiring Outcomes](Assets/dashboard_previews/Recruitment_Hiring_Outcomes.png)
-
-*Ensure that the image filenames match the actual files uploaded in the dashboard_previews folder.*
 
 ## 11. Key Business Analysis Areas
 
