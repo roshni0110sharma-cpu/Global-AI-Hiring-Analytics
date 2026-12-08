@@ -12,7 +12,7 @@ These visualizations help identify important patterns, trends, distributions, an
 
 **File:** `01_hiring_distribution.png`
 
-![Hiring Outcome Distribution](../../Assets/r_model_plots/01_hiring_distribution.png)
+![Hiring Outcome Distribution](../../01_hiring_distribution.png)
 
 **Description:**
 
@@ -24,9 +24,7 @@ These visualizations help identify important patterns, trends, distributions, an
 
 **File:** `02_country_analysis.png`
 
-[View Country-wise Candidate Analysis](02_country_analysis.png)
-
-![Country-wise Candidate Analysis](02_country_analysis.png)
+![Country-wise Candidate Analysis](../../02_country_analysis.png)
 
 **Description:**
 
@@ -38,9 +36,7 @@ These visualizations help identify important patterns, trends, distributions, an
 
 **File:** `03_experience_analysis.png`
 
-[View Experience Analysis](03_experience_analysis.png)
-
-![Experience Analysis](03_experience_analysis.png)
+![Experience Analysis](../../03_experience_analysis.png)
 
 **Description:**
 
@@ -52,9 +48,7 @@ These visualizations help identify important patterns, trends, distributions, an
 
 **File:** `04_technical_score.png`
 
-[View Technical Score Analysis](04_technical_score.png)
-
-![Technical Score Analysis](04_technical_score.png)
+![Technical Score Analysis](../../04_technical_score.png)
 
 **Description:**
 
@@ -66,9 +60,7 @@ These visualizations help identify important patterns, trends, distributions, an
 
 **File:** `05_salary_distribution.png`
 
-[View Salary Distribution](05_salary_distribution.png)
-
-![Salary Distribution](05_salary_distribution.png)
+![Salary Distribution](../../05_salary_distribution.png)
 
 **Description:**
 
@@ -80,9 +72,7 @@ These visualizations help identify important patterns, trends, distributions, an
 
 **File:** `06_ai_specialization.png`
 
-[View AI Specialization Analysis](06_ai_specialization.png)
-
-![AI Specialization Analysis](06_ai_specialization.png)
+![AI Specialization Analysis](../../06_ai_specialization.png)
 
 **Description:**
 
@@ -94,9 +84,7 @@ These visualizations help identify important patterns, trends, distributions, an
 
 **File:** `07_programming_languages.png`
 
-[View Programming Language Analysis](07_programming_languages.png)
-
-![Programming Language Analysis](07_programming_languages.png)
+![Programming Language Analysis](../../07_programming_languages.png)
 
 **Description:**
 
@@ -108,9 +96,7 @@ These visualizations help identify important patterns, trends, distributions, an
 
 **File:** `08_correlation_matrix.png`
 
-[View Correlation Matrix](08_correlation_matrix.png)
-
-![Correlation Matrix](08_correlation_matrix.png)
+![Correlation Matrix](../../08_correlation_matrix.png)
 
 **Description:**
 
@@ -122,9 +108,7 @@ These visualizations help identify important patterns, trends, distributions, an
 
 **File:** `09_yearly_trend.png`
 
-[View Yearly Hiring Trend](09_yearly_trend.png)
-
-![Yearly Hiring Trend](09_yearly_trend.png)
+![Yearly Hiring Trend](../../09_yearly_trend.png)
 
 **Description:**
 
@@ -136,9 +120,7 @@ These visualizations help identify important patterns, trends, distributions, an
 
 **File:** `10_roc_curve.png`
 
-[View Logistic Regression ROC Curve](10_roc_curve.png)
-
-![Logistic Regression ROC Curve](10_roc_curve.png)
+![Logistic Regression ROC Curve](../../10_roc_curve.png)
 
 **Description:**
 
