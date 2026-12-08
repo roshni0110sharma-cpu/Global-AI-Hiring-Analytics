@@ -14,7 +14,7 @@ These visualizations help identify important patterns, trends, distributions, an
 File: 01_hiring_distribution.png
 
 View Hiring Outcome Distribution
-![Hiring Outcome Distribution](../../assets/r_model_plots/01_hiring_distribution.png)
+![Hiring Outcome Distribution](../../Assets/r_model_plots/01_hiring_distribution.png)
 
 **Description:**
 
