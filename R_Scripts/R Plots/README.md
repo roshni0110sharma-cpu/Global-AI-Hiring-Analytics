@@ -11,9 +11,7 @@ These visualizations help identify important patterns, trends, distributions, an
 ### 1. Hiring Outcome Distribution
 
 **File:** `01_hiring_distribution.png`
-File: 01_hiring_distribution.png
 
-View Hiring Outcome Distribution
 ![Hiring Outcome Distribution](../../Assets/r_model_plots/01_hiring_distribution.png)
 
 **Description:**
@@ -26,7 +24,7 @@ View Hiring Outcome Distribution
 
 **File:** `02_country_analysis.png`
 
-![Country-wise Candidate Analysis](../../assets/r_model_plots/02_country_analysis.png)
+![Country-wise Candidate Analysis](../../Assets/r_model_plots/02_country_analysis.png)
 
 **Description:**
 
@@ -38,7 +36,7 @@ View Hiring Outcome Distribution
 
 **File:** `03_experience_analysis.png`
 
-![Experience Analysis](../../assets/r_model_plots/03_experience_analysis.png)
+![Experience Analysis](../../Assets/r_model_plots/03_experience_analysis.png)
 
 **Description:**
 
@@ -50,7 +48,7 @@ View Hiring Outcome Distribution
 
 **File:** `04_technical_score.png`
 
-![Technical Score Analysis](../../assets/r_model_plots/04_technical_score.png)
+![Technical Score Analysis](../../Assets/r_model_plots/04_technical_score.png)
 
 **Description:**
 
@@ -62,7 +60,7 @@ View Hiring Outcome Distribution
 
 **File:** `05_salary_distribution.png`
 
-![Salary Distribution](../../assets/r_model_plots/05_salary_distribution.png)
+![Salary Distribution](../../Assets/r_model_plots/05_salary_distribution.png)
 
 **Description:**
 
@@ -74,7 +72,7 @@ View Hiring Outcome Distribution
 
 **File:** `06_ai_specialization.png`
 
-![AI Specialization Analysis](../../assets/r_model_plots/06_ai_specialization.png)
+![AI Specialization Analysis](../../Assets/r_model_plots/06_ai_specialization.png)
 
 **Description:**
 
@@ -86,7 +84,7 @@ View Hiring Outcome Distribution
 
 **File:** `07_programming_languages.png`
 
-![Programming Language Analysis](../../assets/r_model_plots/07_programming_languages.png)
+![Programming Language Analysis](../../Assets/r_model_plots/07_programming_languages.png)
 
 **Description:**
 
@@ -98,7 +96,7 @@ View Hiring Outcome Distribution
 
 **File:** `08_correlation_matrix.png`
 
-![Correlation Matrix](../../assets/r_model_plots/08_correlation_matrix.png)
+![Correlation Matrix](../../Assets/r_model_plots/08_correlation_matrix.png)
 
 **Description:**
 
@@ -110,7 +108,7 @@ View Hiring Outcome Distribution
 
 **File:** `09_yearly_trend.png`
 
-![Yearly Hiring Trend](../../assets/r_model_plots/09_yearly_trend.png)
+![Yearly Hiring Trend](../../Assets/r_model_plots/09_yearly_trend.png)
 
 **Description:**
 
@@ -122,7 +120,7 @@ View Hiring Outcome Distribution
 
 **File:** `10_roc_curve.png`
 
-![Logistic Regression ROC Curve](../../assets/r_model_plots/10_roc_curve.png)
+![Logistic Regression ROC Curve](../../Assets/r_model_plots/10_roc_curve.png)
 
 **Description:**
 
